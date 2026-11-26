@@ -1,0 +1,16 @@
+[
+  { "id": "nasi-goreng", "kategori": "Makanan", "nama": "Nasi Goreng Spesial", "deskripsi": "Nasi goreng dengan telur, ayam suwir, dan kerupuk.", "harga": 28000, "gambar": "images/nasi-goreng.jpg" },
+  { "id": "ayam-bakar", "kategori": "Makanan", "nama": "Ayam Bakar Madu", "deskripsi": "Ayam bakar bumbu madu, lalapan, dan sambal.", "harga": 32000, "gambar": "images/ayam-bakar.jpg" },
+  { "id": "mie-goreng", "kategori": "Makanan", "nama": "Mie Goreng Jawa", "deskripsi": "Mie goreng bumbu manis gurih dengan sayuran.", "harga": 25000, "gambar": "images/mie-goreng.jpg" },
+  { "id": "soto-ayam", "kategori": "Makanan", "nama": "Soto Ayam", "deskripsi": "Soto kuah kuning dengan nasi dan koya.", "harga": 24000, "gambar": "images/soto-ayam.jpg" },
+
+  { "id": "pisang-goreng", "kategori": "Snack", "nama": "Pisang Goreng Keju", "deskripsi": "Pisang goreng renyah dengan parutan keju.", "harga": 15000, "gambar": "images/pisang-goreng.jpg" },
+  { "id": "kentang-goreng", "kategori": "Snack", "nama": "Kentang Goreng", "deskripsi": "Kentang goreng dengan saus sambal dan mayo.", "harga": 16000, "gambar": "images/kentang-goreng.jpg" },
+  { "id": "tahu-crispy", "kategori": "Snack", "nama": "Tahu Crispy", "deskripsi": "Tahu goreng tepung dengan cabai rawit.", "harga": 14000, "gambar": "images/tahu-crispy.jpg" },
+  { "id": "risoles", "kategori": "Snack", "nama": "Risoles Mayo", "deskripsi": "Risoles isi sayur, telur, dan mayones.", "harga": 15000, "gambar": "images/risoles.jpg" },
+
+  { "id": "es-teh", "kategori": "Minuman", "nama": "Es Teh Manis", "deskripsi": "Teh dingin dengan gula pas.", "harga": 6000, "gambar": "images/es-teh.jpg" },
+  { "id": "es-jeruk", "kategori": "Minuman", "nama": "Es Jeruk Peras", "deskripsi": "Jeruk peras segar dengan es batu.", "harga": 10000, "gambar": "images/es-jeruk.jpg" },
+  { "id": "kopi-susu", "kategori": "Minuman", "nama": "Kopi Susu Gula Aren", "deskripsi": "Espresso, susu, dan gula aren.", "harga": 18000, "gambar": "images/kopi-susu.jpg" },
+  { "id": "jus-alpukat", "kategori": "Minuman", "nama": "Jus Alpukat", "deskripsi": "Alpukat kental dengan cokelat cair.", "harga": 17000, "gambar": "images/jus-alpukat.jpg" }
+]
