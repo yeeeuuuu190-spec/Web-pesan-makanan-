@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Warung Kita - Menu & Pesan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="kepala">
+    <h1 id="nama-restoran">Warung Kita</h1>
+    <p>Pilih menu, kirim pesanan lewat WhatsApp.</p>
+  </header>
+
+  <nav class="tab" id="tab" aria-label="Kategori menu"></nav>
+
+  <main>
+    <ul class="daftar" id="daftar"></ul>
+    <p class="catatan">Gambar hanyalah ilustrasi buatan AI. Tampilan asli makanan bisa berbeda.</p>
+  </main>
+
+  <div class="bar" id="bar" hidden>
+    <button class="bar-tombol" id="buka-keranjang">
+      <span id="bar-jumlah">0 item</span>
+      <span id="bar-total">Rp 0</span>
+    </button>
+  </div>
+
+  <dialog id="keranjang">
+    <form method="dialog" class="k-atas">
+      <h2>Pesanan kamu</h2>
+      <button class="tutup" aria-label="Tutup">Tutup</button>
+    </form>
+    <ul class="k-daftar" id="k-daftar"></ul>
+    <p class="k-total">Total <strong id="k-total">Rp 0</strong></p>
+    <div class="k-isian">
+      <label>Nama <input id="in-nama" autocomplete="name"></label>
+      <label>Nomor meja <input id="in-meja" inputmode="numeric"></label>
+      <label>Catatan <textarea id="in-catatan" rows="2" placeholder="Contoh: tidak pedas"></textarea></label>
+    </div>
+    <button class="kirim" id="kirim">Kirim pesanan ke WhatsApp</button>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
